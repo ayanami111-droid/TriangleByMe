@@ -78,7 +78,7 @@ def check_triangle():
 ---
 ## Автор
 
-* **danya ayanami** - *Initial work* - [Мой ГитХаб](https://github.com/PurpleBooth)
+* **danya ayanami** - **[Мой ГитХаб](https://github.com/ayanami111-droid)**
 
 ![](https://i.pinimg.com/736x/77/32/74/7732743f4eacc79a3ec7521814d76a4a.jpg)
 
